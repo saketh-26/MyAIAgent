@@ -34,7 +34,7 @@ HTML_PAGE = """<!DOCTYPE html>
     const sendBtn = document.getElementById("send");
 
     const messages = [
-      { role: "system", content: "You are a helpful programming mentor." }
+      { role: "system", content: "You are a helpful Placement mentor." }
     ];
 
     function addMessage(sender, text, cssClass) {
